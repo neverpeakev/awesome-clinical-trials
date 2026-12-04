@@ -56,6 +56,7 @@
 - [ClinicalTrials.gov Parser](https://github.com/clinical-trials-research/clinical-trials-gov-parser) - Tools for parsing and analyzing ClinicalTrials.gov data.
 - [TrialStreamer](https://github.com/ijmarshall/trialstreamer) - Living systematic review system for clinical trials.
 - [PyTrials](https://github.com/jvfe/pytrials) - Python wrapper for the ClinicalTrials.gov API.
+- [clinicaltrial-watch](https://github.com/partrita/clinicaltrial-watch) - Tracks the trials you follow on ClinicalTrials.gov, detects changes in recruitment status, phase and completion dates, and publishes a before/after history as a Quarto website.
 
 ## Data Standards
 
