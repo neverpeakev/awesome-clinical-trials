@@ -42,6 +42,10 @@
 - [Castor](https://www.castoredc.com/) - Electronic data capture and clinical trial management.
 - [REDCap](https://projectredcap.org/) - Free, secure web application for research data capture. Used by 6,300+ institutions.
 
+## Trial Design & Planning
+
+- [OpiCalc Cluster RCT Sample Size](https://www.opicalc.com/research/tools/cluster-rct-sample-size) - Plans sample size for cluster randomized trials using design assumptions.
+
 ## APIs & Developer Tools
 
 - [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api) - Official REST API for querying clinical trial data.
